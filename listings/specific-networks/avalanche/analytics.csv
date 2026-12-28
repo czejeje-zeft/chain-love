@@ -12,6 +12,7 @@ coinmarketcap-hobbyist,,!offer:coinmarketcap-hobbyist,"[""[Buy](https://coinmark
 coinmarketcap-professional,,!offer:coinmarketcap-professional,"[""[Buy](https://coinmarketcap.com/api/pricing/)"",""[Dashboard](https://coinmarketcap.com/currencies/avalanche/)""]",mainnet,,,,,,,,,
 coinmarketcap-standard,,!offer:coinmarketcap-standard,"[""[Buy](https://coinmarketcap.com/api/pricing/)"",""[Dashboard](https://coinmarketcap.com/currencies/avalanche/)""]",mainnet,,,,,,,,,
 coinmarketcap-startup,,!offer:coinmarketcap-startup,"[""[Buy](https://coinmarketcap.com/api/pricing/)"",""[Dashboard](https://coinmarketcap.com/currencies/avalanche/)""]",mainnet,,,,,,,,,
+coinstats-portfolio-premium-mainnet,,!offer:coinstats-portfolio-premium,"[""[Connection Guide](https://coinstats.app/connect/avalanche-wallet/)"",""[Pricing](https://coinstats.app/pricing/)""]",mainnet,"[""Wallet Balances"",""Token Holdings"",""Token Prices"",""Transaction History""]",,,,,,,,
 cryptoquant-mainnet-advanced,,!offer:cryptoquant-advanced,"[""[Dashboard](https://cryptoquant.com/asset/avax/summary)""]",mainnet,,,,,,,,,
 cryptoquant-mainnet-basic,,!offer:cryptoquant-basic,"[""[Dashboard](https://cryptoquant.com/asset/avax/summary)""]",mainnet,,,,,,,,,
 cryptoquant-mainnet-premium,,!offer:cryptoquant-premium,"[""[Dashboard](https://cryptoquant.com/asset/avax/summary)""]",mainnet,,,,,,,,,
